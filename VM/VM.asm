@@ -42,15 +42,6 @@ align 16
     v_xmm14     DQ ?,?
     v_xmm15     DQ ?,?
     v_rflags    DQ ?
-align 16 
-    v_eax       DD ?
-    v_ebx       DD ? 
-    v_ecx       DD ?
-    v_edx       DD ?
-    v_ebp       DD ?
-    v_esp       DD ?
-    v_esi       DD ?
-    v_edi       DD ?
 ends
 
 section '.data' data readable writeable
