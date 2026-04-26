@@ -151,8 +151,7 @@ vm_loop:
     JE     vm_end
 
     MOV    RSI, [ctx.v_ip]
-    MOVZX  RAX, byte [RS
-I]
+    MOVZX  RAX, byte [RSI]
     MOV    R8, RAX
     OR     R8, VM_KEY
     MOV    R9, RAX
